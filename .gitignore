@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local scrape outputs
+/products.xlsx
+/products.csv
+/products.sqlite
+/output/
