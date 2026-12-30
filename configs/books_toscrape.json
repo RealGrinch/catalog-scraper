@@ -1,0 +1,42 @@
+{
+  "name": "books.toscrape.com",
+  "start_url": "https://books.toscrape.com/",
+  "dedupe_key": "url",
+  "http": {
+    "user_agent": "CatalogScraper/1.0 (demo; educational scraping sandbox)",
+    "timeout_seconds": 20,
+    "concurrency": 4,
+    "delay_seconds": 0.25,
+    "max_retries": 3,
+    "backoff_base": 0.5
+  },
+  "listing": {
+    "item": "article.product_pod",
+    "fields": {
+      "title": { "selector": "h3 a", "attribute": "title" },
+      "price": { "selector": "p.price_color", "transform": "collapse_whitespace" },
+      "availability": { "selector": "p.instock.availability", "transform": "collapse_whitespace" },
+      "rating": { "selector": "p.star-rating", "attribute": "class", "transform": "star_rating" },
+      "url": { "selector": "h3 a", "attribute": "href", "transform": "absolute_url" }
+    },
+    "pagination": { "next": "li.next a", "attribute": "href" }
+  },
+  "product": {
+    "enabled": true,
+    "url_field": "url",
+    "fields": {
+      "category": {
+        "selector": "ul.breadcrumb li a",
+        "match": "last",
+        "transform": "collapse_whitespace"
+      },
+      "availability": {
+        "selector": "p.instock.availability",
+        "transform": "collapse_whitespace"
+      }
+    }
+  },
+  "export": {
+    "columns": ["title", "price", "availability", "rating", "category", "url"]
+  }
+}

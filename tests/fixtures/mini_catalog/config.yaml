@@ -1,0 +1,45 @@
+name: mini-catalog
+start_url: https://example.test/catalog/
+dedupe_key: url
+
+http:
+  user_agent: "CatalogScraperTest/1.0"
+  timeout_seconds: 5
+  concurrency: 2
+  delay_seconds: 0
+  max_retries: 2
+  backoff_base: 0
+
+listing:
+  item: article.product_pod
+  fields:
+    title:
+      selector: h3 a
+      attribute: title
+    price:
+      selector: p.price_color
+    availability:
+      selector: p.availability
+      transform: collapse_whitespace
+    rating:
+      selector: p.star-rating
+      attribute: class
+      transform: star_rating
+    url:
+      selector: h3 a
+      attribute: href
+      transform: absolute_url
+  pagination:
+    next: li.next a
+    attribute: href
+
+product:
+  enabled: true
+  url_field: url
+  fields:
+    category:
+      selector: ul.breadcrumb li a
+      match: last
+
+export:
+  columns: [title, price, availability, rating, category, url]
