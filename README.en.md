@@ -2,7 +2,7 @@
 
 [Русский](README.md) · **English**
 
-[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![CI](https://github.com/TonyGrey13/catalog-scraper/actions/workflows/ci.yml/badge.svg)](https://github.com/TonyGrey13/catalog-scraper/actions/workflows/ci.yml)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![CI](https://github.com/RealGrinch/catalog-scraper/actions/workflows/ci.yml/badge.svg)](https://github.com/RealGrinch/catalog-scraper/actions/workflows/ci.yml)
 
 The script walks catalog pages, collects product cards, and writes a table to Excel, CSV, or SQLite. Use it when prices and attributes need to come off a site as a ready file.
 
@@ -26,7 +26,7 @@ Demo project with sample data. I can adapt it to your workflow.
 Python 3.11 or newer is required.
 
 ```bash
-git clone https://github.com/TonyGrey13/catalog-scraper.git
+git clone https://github.com/RealGrinch/catalog-scraper.git
 cd catalog-scraper
 python -m venv .venv
 ```

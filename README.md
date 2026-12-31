@@ -2,7 +2,7 @@
 
 **Русский** · [English](README.en.md)
 
-[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![CI](https://github.com/TonyGrey13/catalog-scraper/actions/workflows/ci.yml/badge.svg)](https://github.com/TonyGrey13/catalog-scraper/actions/workflows/ci.yml)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![CI](https://github.com/RealGrinch/catalog-scraper/actions/workflows/ci.yml/badge.svg)](https://github.com/RealGrinch/catalog-scraper/actions/workflows/ci.yml)
 
 Скрипт обходит страницы каталога, собирает карточки товаров и сохраняет таблицу в Excel, CSV или SQLite. Нужен, когда цены и характеристики снимают с сайта и отдают готовым файлом.
 
@@ -26,7 +26,7 @@
 Нужен Python 3.11 или новее.
 
 ```bash
-git clone https://github.com/TonyGrey13/catalog-scraper.git
+git clone https://github.com/RealGrinch/catalog-scraper.git
 cd catalog-scraper
 python -m venv .venv
 ```
