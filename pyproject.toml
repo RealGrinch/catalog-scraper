@@ -38,7 +38,7 @@ dev = [
 catalog-scraper = "catalog_scraper.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/TonyGrey13/catalog-scraper"
+Homepage = "https://github.com/RealGrinch/catalog-scraper"
 
 [tool.setuptools.packages.find]
 where = ["src"]
